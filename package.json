@@ -1,5 +1,5 @@
 {
-  "name": "nodeporter",
+  "name": "nodeporter-cli",
   "version": "0.1.0",
   "description": "CLI to list and manage Node processes listening on ports on macOS",
   "bin": {

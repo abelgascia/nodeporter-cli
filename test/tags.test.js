@@ -94,3 +94,10 @@ test('tagsForProcess - multiple tags sorted', () => {
   };
   assert.deepEqual(tagsForProcess(proc, tagMap), ['a-tag', 'z-tag']);
 });
+
+test('saveTags - throws on unwritable path', () => {
+  assert.throws(
+    () => saveTags({ version: 1, tags: {} }, '/nonexistent-dir/tags.json'),
+    /ENOENT/
+  );
+});

@@ -4,7 +4,7 @@ set -euo pipefail
 VERSION="latest"
 CHANNEL="${NODEPORTER_CHANNEL:-npm}"
 NPM_PACKAGE="${NODEPORTER_NPM_PACKAGE:-nodeporter}"
-GITHUB_REPO="${NODEPORTER_GITHUB_REPO:-lgascia/nodeporter}"
+GITHUB_REPO="${NODEPORTER_GITHUB_REPO:-abelgascia/nodeporter}"
 
 usage() {
   cat <<'USAGE'
@@ -19,7 +19,7 @@ Options:
       - github: tag, branch, or commit (latest -> main)
   -c  Channel: npm | github (default: npm)
   -p  npm package name (default: nodeporter)
-  -r  GitHub repo owner/repo (default: lgascia/nodeporter)
+  -r  GitHub repo owner/repo (default: abelgascia/nodeporter)
   -h  Help
 
 Examples:

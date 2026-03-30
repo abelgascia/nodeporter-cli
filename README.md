@@ -28,13 +28,13 @@ Install with aliases included:
 ### Script installer
 
 ```bash
-curl -fsSL https://raw.githubusercontent.com/lgascia/nodeporter/main/install.sh | bash
+curl -fsSL https://raw.githubusercontent.com/abelgascia/nodeporter/main/install.sh | bash
 ```
 
 Specific version:
 
 ```bash
-curl -fsSL https://raw.githubusercontent.com/lgascia/nodeporter/main/install.sh | bash -s -- -s 0.1.0
+curl -fsSL https://raw.githubusercontent.com/abelgascia/nodeporter/main/install.sh | bash -s -- -s 0.1.0
 ```
 
 ### npm
@@ -46,7 +46,7 @@ npm install -g nodeporter
 ### Homebrew (once tap/formula is published)
 
 ```bash
-brew install lgascia/tap/nodeporter
+brew install abelgascia/tap/nodeporter
 ```
 
 ## Local Install

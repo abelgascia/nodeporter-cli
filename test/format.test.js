@@ -102,3 +102,23 @@ test('table - column width is max of title and content', () => {
   const lines = table(rows, cols).split('\n');
   assert.ok(lines[0].length >= 'A VERY LONG TITLE'.length);
 });
+
+test('formatSizeFromKb - zero returns 0.0 KB', () => {
+  assert.equal(formatSizeFromKb(0), '0.0 KB');
+});
+
+test('formatSizeFromKb - exactly 1024 converts to MB', () => {
+  assert.equal(formatSizeFromKb(1024), '1.0 MB');
+});
+
+test('padRight - longer than width returns as-is', () => {
+  assert.equal(padRight('abcde', 4), 'abcde');
+});
+
+test('table - empty rows returns header and divider only', () => {
+  const cols = [{ key: 'x', title: 'X' }];
+  const lines = table([], cols).split('\n');
+  assert.equal(lines.length, 2);
+  assert.ok(lines[0].includes('X'));
+  assert.ok(lines[1].startsWith('-'));
+});

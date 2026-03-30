@@ -86,6 +86,21 @@ test('scanNodeModulesDirectories - empty dir returns no results', () => {
   } finally { cleanup(dir); }
 });
 
+test('scanNodeModulesDirectories - inaccessible dir skipped without throwing', () => {
+  const dir = makeTmp();
+  try {
+    const restricted = path.join(dir, 'restricted');
+    fs.mkdirSync(restricted);
+    fs.chmodSync(restricted, 0o000);
+    const result = scanNodeModulesDirectories(dir);
+    // Should not throw; inaccessible dir goes into skipped
+    assert.equal(result.directories.length, 0);
+    assert.equal(result.skipped.length, 1);
+    // Restore permissions so cleanup can delete it
+    fs.chmodSync(restricted, 0o755);
+  } finally { cleanup(dir); }
+});
+
 // removeNodeModulesDirectories tests
 test('removeNodeModulesDirectories - removes directory and reports ok', () => {
   const dir = makeTmp();

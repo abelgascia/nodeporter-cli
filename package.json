@@ -7,6 +7,12 @@
     "np": "./bin/nodeporter.js",
     "npt": "./bin/nodeporter.js"
   },
+  "files": [
+    "bin/",
+    "lib/",
+    "install.sh",
+    "README.md"
+  ],
   "scripts": {
     "start": "node ./bin/nodeporter.js",
     "lint": "node --check ./bin/nodeporter.js",

@@ -37,6 +37,12 @@ Specific version:
 curl -fsSL https://raw.githubusercontent.com/lgascia/nodeporter/main/install.sh | bash -s -- -s 0.1.0
 ```
 
+### npm
+
+```bash
+npm install -g nodeporter
+```
+
 ### Homebrew (once tap/formula is published)
 
 ```bash
@@ -78,20 +84,25 @@ Controls:
 ## Commands
 
 ```bash
+nodeporter --version
+nodeporter -v
 nodeporter menu
 nodeporter live
+nodeporter live --interval=2000
 nodeporter list
 nodeporter list 3000
 nodeporter info api-dev
 nodeporter tag 3000 api-dev
 nodeporter untag api-dev
 nodeporter tags
+nodeporter tags --clean
 nodeporter kill api-dev --yes
 nodeporter kill api-dev --sudo --yes
 nodeporter kill pid:12345 --signal=SIGTERM --force --timeout=2000 --yes
 nodeporter kill-all --sudo --yes
 nodeporter cache-clean --yes
 nodeporter modules-clean ~/projects
+nodeporter modules-clean ~/projects --path=~/projects
 nodeporter modules-clean ~/projects --select=1,3-5 --yes
 nodeporter modules-clean ~/projects --all --yes
 ```

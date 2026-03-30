@@ -7,9 +7,17 @@
     "np": "./bin/nodeporter.js",
     "npt": "./bin/nodeporter.js"
   },
+  "files": [
+    "bin/",
+    "lib/",
+    "install.sh",
+    "README.md"
+  ],
   "scripts": {
     "start": "node ./bin/nodeporter.js",
-    "lint": "node --check ./bin/nodeporter.js"
+    "lint": "node --check ./bin/nodeporter.js",
+    "test": "node --test 'test/**/*.test.js'",
+    "test:watch": "node --test --watch 'test/**/*.test.js'"
   },
   "engines": {
     "node": ">=18"

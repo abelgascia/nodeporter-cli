@@ -1,0 +1,7 @@
+name: gitleaks
+on: [push, pull_request]
+permissions:
+  contents: read
+jobs:
+  gitleaks:
+    uses: abelgascia/ci-workflows/.github/workflows/gitleaks.yml@main
